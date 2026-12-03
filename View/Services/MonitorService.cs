@@ -33,7 +33,8 @@ public  class  MonitorService
 //
 
 //----------------------------------------------------------------
-/**   デフォルトコンストラクタ。
+/**   インスタンスを初期化する
+**  （デフォルトコンストラクタ）。
 **
 **/
 public  MonitorService()
@@ -48,6 +49,10 @@ public  MonitorService()
 //    Public Member Functions.
 //
 
+//----------------------------------------------------------------
+/**   モニター製品名を検索する。
+**
+**/
 public  string
 FindMonitorFriendlyNames(
         string  deviceName)
