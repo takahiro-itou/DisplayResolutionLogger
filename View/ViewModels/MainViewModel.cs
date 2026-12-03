@@ -110,7 +110,7 @@ OnSessionEnding(SessionEndingCancelEventArgs e)
 
 
 //----------------------------------------------------------------
-/**
+/**   ストレージにログデータをセーブする。
 **
 **/
 public  virtual  void
@@ -123,7 +123,7 @@ SaveLogs()
 }
 
 //----------------------------------------------------------------
-/**
+/**   ログを開始する。
 **
 **/
 public  virtual  void
@@ -147,8 +147,12 @@ StartLogger()
 
 
 //----------------------------------------------------------------
-/**
+/**   ログを書き込む。
 **
+**  @param [in] eventKind
+**  @param [in] eventTitle
+**  @param [in] localTitle
+**  @param [in] flagSave
 **/
 public  virtual  void
 WriteDetailLog(
